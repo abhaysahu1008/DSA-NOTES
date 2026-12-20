@@ -27,10 +27,3 @@ var removeDuplicates = function (nums) {
   nums.length = write + 1;
   return write + 1;
 };
-```
-
-- **Gotchas:**
-  - Never use `=` (assignment) inside `if (nums[read] !== nums[write])`.
-  - Don't use `j < arrNew` as a loop bound (always `.length`).
-  - Don't use the comma operator in `return` (`return a, b` only returns `b`).
-  - Guard empty input `[]` -> `0`.
